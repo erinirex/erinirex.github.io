@@ -112,7 +112,7 @@
       </ul>
     </section>
       <section id="education" class="content-section">
-        <div class="section-heading"><p class="eyebrow">ALONG THE WAY</p><h2>Education</h2></div>
+        <div class="section-heading"><h2>Education</h2></div>
         <ul class="section-body timeline">{% for item in p.education %}<li><span class="entry-date">{{ item.date | escape }}</span><div><h3>{{ item.school | escape }}</h3><p>{{ item.detail | escape }}</p></div></li>{% else %}<li><p class="empty-copy">Education details coming soon.</p></li>{% endfor %}</ul>
       </section>
       
