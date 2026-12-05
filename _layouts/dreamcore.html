@@ -278,11 +278,11 @@
       </section>
      
       <section id="experience" class="content-section">
-        <div class="section-heading"><p class="eyebrow">LEARNING BY DOING</p><h2>Experience</h2></div>
+        <div class="section-heading"><h2>Experience</h2></div>
         <div class="section-body">{% for item in p.experience %}<article class="experience-entry{% if item.logo %} has-logo{% endif %}"><span class="entry-date">{{ item.date | escape }}</span>{% if item.logo %}<img class="experience-logo" src="{{ item.logo | relative_url }}" alt="{{ item.logo_alt | default: item.organization | escape }}">{% endif %}<div><h3>{{ item.role | escape }}</h3><p class="organization">{% if item.url %}<a href="{{ item.url | relative_url }}">{{ item.organization | escape }}</a>{% else %}{{ item.organization | escape }}{% endif %}</p><p>{{ item.detail | escape }}</p></div></article>{% else %}<p class="empty-copy">More to share soon.</p>{% endfor %}</div>
       </section>
       <section id="service" class="content-section">
-        <div class="section-heading"><p class="eyebrow">GIVING BACK</p><h2>Service & Volunteer</h2></div>
+        <div class="section-heading"><h2>Service & Volunteer</h2></div>
         <div class="section-body">{% for item in p.service %}
           <article class="service-entry{% if item.image %} service-with-image{% endif %}">
             <span class="entry-date">{{ item.date | escape }}</span>
@@ -298,7 +298,7 @@
         {% else %}<p class="empty-copy">More to share soon.</p>{% endfor %}</div>
       </section>
       <section id="misc" class="content-section">
-        <div class="section-heading"><p class="eyebrow">OUTSIDE THE LINES</p><h2>Misc</h2></div>
+        <div class="section-heading"><h2>Misc</h2></div>
         <div class="section-body">{% for item in p.misc %}<article class="misc-entry"><h3>{% if item.url %}<a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3><p>{{ item.text | escape }}</p></article>{% else %}<p class="empty-copy">A little space for life beyond computer science. More soon.</p>{% endfor %}</div>
       </section>
     </main>
