@@ -1,14 +1,8 @@
 {
   "name": "Shujun (Erin) Xia",
   "subtitle": "You can call me Erin.",
-  "description": "Shujun Xia (Erin), a senior studying Computer Science at Columbia University.",
+  "description": "Shujun Xia (Erin), a senior studying Computer Science at Columbia University, working with Prof. Kathleen McKeown, Prof. Micah Goldblum, and Prof. Adam Block.",
   "intro": "I'm a senior at Columbia University studying Computer Science. Welcome to my little corner of the internet.",
-  "about": "I'm Shujun Xia, also known as Erin. I'm currently a senior studying Computer Science at Columbia University. This space brings together my work, ideas, and the things I'm exploring along the way.",
-  "interests": [
-    "Columbia University",
-    "Computer Science",
-    "Senior"
-  ],
   "email": "sx2394@columbia.edu",
   "github": "https://github.com/erinirex",
   "x": "https://twitter.com/erinirex",
@@ -73,13 +67,20 @@
       "date": "2026-Present",
       "role": "Research Intern",
       "organization": "Columbia University",
-      "detail": "Advised by Prof. Kathleen McKeown."
+      "detail": "Advised by Prof. Kathleen McKeown.",
+      "detail_links": [
+        { "text": "Prof. Kathleen McKeown", "url": "https://www.cs.columbia.edu/~kathy/" }
+      ]
     },
     {
       "date": "2026-Present",
       "role": "Research Intern",
       "organization": "Columbia University",
-      "detail": "Advised by Prof. Micah Goldblum and Prof. Adam Block."
+      "detail": "Advised by Prof. Micah Goldblum and Prof. Adam Block.",
+      "detail_links": [
+        { "text": "Prof. Micah Goldblum", "url": "https://goldblum.github.io/" },
+        { "text": "Prof. Adam Block", "url": "https://abblock.github.io/" }
+      ]
     },
     {
       "date": "2025-2026",
@@ -91,7 +92,10 @@
       "date": "2023-2026",
       "role": "Research Intern",
       "organization": "VISAL, City University of Hong Kong",
-      "detail": "Advised by Prof. Antoni Chan."
+      "detail": "Advised by Prof. Antoni Chan.",
+      "detail_links": [
+        { "text": "Prof. Antoni Chan", "url": "https://www.cs.cityu.edu.hk/~abchan/" }
+      ]
     }
   ],
   "service": [
