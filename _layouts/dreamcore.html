@@ -43,7 +43,7 @@
           <p class="eyebrow">{{ p.eyebrow | escape }}</p>
           <h2 id="name">{{ p.name | escape }}<span class="name-star" aria-hidden="true">✧</span></h2>
           <p class="subtitle">{{ p.subtitle | escape }}</p>
-          <p class="intro">{{ p.intro | escape }}</p>
+          <p class="intro">{% assign intro_html = p.intro | escape %}{% for link in p.intro_links %}{% capture link_html %}<a class="prof-link" href="{{ link.url | escape }}">{{ link.text | escape }}</a>{% endcapture %}{% assign link_text = link.text | escape %}{% assign intro_html = intro_html | replace: link_text, link_html %}{% endfor %}{{ intro_html }}</p>
           <p class="intro" style="margin-top: 1em;">
           <strong>Research interests.</strong>
           <!-- My research interests include, but are not limited to, post-training of (M)LLMs, spatial reasoning of large multimodal models in interactive scenarios, and reinforcement learning. -->

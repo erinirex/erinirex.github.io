@@ -2,7 +2,12 @@
   "name": "Shujun (Erin) Xia",
   "subtitle": "You can call me Erin.",
   "description": "Shujun Xia (Erin), a senior studying Computer Science at Columbia University, working with Prof. Kathleen McKeown, Prof. Micah Goldblum, and Prof. Adam Block.",
-  "intro": "I'm a senior at Columbia University studying Computer Science. Welcome to my little corner of the internet.",
+  "intro": "I'm a senior at Columbia University studying Computer Science, working with Prof. Kathleen McKeown, Prof. Micah Goldblum, and Prof. Adam Block. Welcome to my little corner of the internet.",
+  "intro_links": [
+    { "text": "Prof. Kathleen McKeown", "url": "https://www.cs.columbia.edu/~kathy/" },
+    { "text": "Prof. Micah Goldblum", "url": "https://goldblum.github.io/" },
+    { "text": "Prof. Adam Block", "url": "https://abblock.github.io/" }
+  ],
   "email": "sx2394@columbia.edu",
   "github": "https://github.com/erinirex",
   "x": "https://twitter.com/erinirex",
